@@ -19,3 +19,9 @@
 [通过 GitHub Issues 联系开发者](https://github.com/youfclon-png/WoYaoScan-Support/issues)。反馈在应用之外提交，账号名和反馈内容公开可见，请勿提交扫描件或个人信息。使用 GitHub 时适用该平台的隐私政策。
 
 如数据处理方式发生改变，我们会更新本页。
+
+## English · Privacy policy
+
+The iPhone app processes documents, text recognition, image edits and PDF creation on your device. No account is required. The app does not transmit your scans or usage data to the developer or use advertising trackers. Camera access is used to capture pages. You select the images to import and can grant permission to add results to Photos. Manage permissions in Settings.
+
+Swipe left to delete local exports. Uninstalling removes app data. Copies saved elsewhere must be managed separately. Your chosen backup, sync and sharing services follow their own settings. Feedback on GitHub is public. Do not post scans or personal data. Contact the developer through [GitHub Issues](https://github.com/youfclon-png/WoYaoScan-Support/issues).
